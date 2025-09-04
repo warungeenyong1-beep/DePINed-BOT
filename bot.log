@@ -1,0 +1,26 @@
+nohup: ignoring input
+[37m[1m1. Run With Free Proxyscrape Proxy[0m
+[37m[1m2. Run With Private Proxy[0m
+[37m[1m3. Run Without Proxy[0m
+[34m[1mChoose [1/2/3] -> [0m[36m[1m[ 09/04/25 21:07:13 WIB ][0m[37m[1m | [0m[31m[1mError: [Errno 9] Bad file descriptor[0m
+Traceback (most recent call last):
+  File "/home/shukaku/DePINed-BOT/bot.py", line 339, in <module>
+    asyncio.run(bot.main())
+  File "/usr/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/shukaku/DePINed-BOT/bot.py", line 334, in main
+    raise e
+  File "/home/shukaku/DePINed-BOT/bot.py", line 280, in main
+    use_proxy_choice, rotate_proxy = self.print_question()
+                                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shukaku/DePINed-BOT/bot.py", line 136, in print_question
+    choose = int(input(f"{Fore.BLUE + Style.BRIGHT}Choose [1/2/3] -> {Style.RESET_ALL}").strip())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 9] Bad file descriptor
